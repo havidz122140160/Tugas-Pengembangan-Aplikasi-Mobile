@@ -1,0 +1,13 @@
+Pengembangan Aplikasi Mobile
+
+Nama    : Havidz Ridho Pratama
+NIM     : 122140160
+Kelas   : PAM-RB
+
+Link Repository GitHub:
+https://github.com/havidz122140160/Tugas-Pengembangan-Aplikasi-Mobile.git
+
+Keterangan:
+Pengerjaan dilakukan di Proyek Gradle Utama, masing-masing file yang terkait dengan Tugas terkait disalin kedalam masing-masing folder.
+
+Semua pengerjaan tugas diunggah ke dalam satu repository GitHub Utama.

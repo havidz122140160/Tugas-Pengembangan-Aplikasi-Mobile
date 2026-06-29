@@ -1,0 +1,33 @@
+# ==========================================
+# GITIGNORE UNTUK PROYEK UTAMA PAM
+# ==========================================
+
+# Abaikan berkas materi perkuliahan dengan ekstensi PDF
+*.pdf
+
+# Abaikan berkas Gradle lokal dan hasil build
+.gradle/
+build/
+**/build/
+**/.gradle/
+
+# Abaikan file properties lokal (menyimpan rahasia API keys / SDK paths)
+local.properties
+**/local.properties
+
+# Abaikan file konfigurasi IDE (Android Studio / IntelliJ)
+.idea/
+**/.idea/
+*.iml
+**/*.iml
+.navigation/
+.gradle
+
+# Abaikan file log dan cache OS
+.DS_Store
+Thumbs.db
+
+# Abaikan build artifacts KMP spesifik
+**/build/
+.kotlin/
+**/.kotlin/
